@@ -3,47 +3,76 @@
   --mm-sans: var(--font-body-family, 'Instrument Sans', sans-serif);
   --mm-ink: #2c322c;
   --mm-muted: #5c645c;
-  --mm-paper: #f7f4ee;
+  --mm-paper: rgba(247, 244, 238, 0.9);
   --mm-sage: #6b7a63;
   color: var(--mm-ink);
-  background: var(--mm-paper);
+  background: transparent;
+  position: relative;
+  z-index: 2;
 }
 
 .coming-soon * {
   box-sizing: border-box;
 }
 
+.coming-soon-world__stage {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.coming-soon-world__bg {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 280%;
+  object-fit: cover;
+  object-position: top center;
+  will-change: transform;
+}
+
+.coming-soon-world__layers {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 6;
+  pointer-events: none;
+}
+
+.coming-soon-float {
+  position: absolute;
+  width: min(28vw, 22rem);
+  height: auto;
+  mix-blend-mode: multiply;
+  filter: drop-shadow(0 12px 18px rgba(30, 36, 28, 0.18));
+  will-change: transform;
+}
+
+.coming-soon-float--sm {
+  width: min(18vw, 14rem);
+}
+
+.coming-soon-float--lg {
+  width: min(42vw, 36rem);
+}
+
 .coming-soon__hero {
   position: relative;
-  min-height: 100svh;
+  z-index: 2;
+  min-height: 30svh;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
   color: #fff;
-  overflow: hidden;
-}
-
-.coming-soon__media,
-.coming-soon__media img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-
-.coming-soon__media {
-  background:
-    radial-gradient(ellipse at 30% 70%, rgba(90, 110, 80, 0.25), transparent 50%),
-    linear-gradient(180deg, #8aa0a8 0%, #6d7f6a 45%, #4a5a48 100%);
 }
 
 .coming-soon__shade {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(180deg, rgba(20, 28, 24, 0.28) 0%, rgba(20, 28, 24, 0.08) 38%, rgba(20, 28, 24, 0.55) 100%);
+  background: linear-gradient(180deg, rgba(20, 28, 24, 0.22) 0%, rgba(20, 28, 24, 0.08) 100%);
   pointer-events: none;
 }
 
@@ -51,18 +80,18 @@
   position: relative;
   z-index: 1;
   display: grid;
-  gap: 2.4rem;
+  gap: 1.2rem;
   width: 100%;
   max-width: 120rem;
   margin: 0 auto;
-  padding: 4.8rem 2.4rem 6.4rem;
+  padding: 7.2rem 2.4rem 2.4rem;
 }
 
 @media screen and (min-width: 750px) {
   .coming-soon__hero-inner {
     grid-template-columns: 1.2fr 0.8fr;
     align-items: end;
-    padding: 6.4rem 4.8rem 7.2rem;
+    padding: 8rem 4.8rem 2.8rem;
   }
 }
 
@@ -78,7 +107,7 @@
 .coming-soon__title {
   margin: 0;
   font-family: var(--mm-script);
-  font-size: clamp(4.4rem, 8vw, 8.8rem);
+  font-size: clamp(3.2rem, 6vw, 6.4rem);
   font-weight: 400;
   line-height: 1.05;
   letter-spacing: 0.01em;
@@ -96,7 +125,10 @@
 }
 
 .coming-soon__panel {
+  position: relative;
+  z-index: 2;
   padding: 6.4rem 2.4rem;
+  background: var(--mm-paper);
 }
 
 @media screen and (min-width: 750px) {
@@ -137,7 +169,7 @@
 }
 
 .coming-soon__panel--note {
-  background: #fff;
+  background: rgba(255, 255, 255, 0.9);
   border-top: 1px solid rgba(44, 50, 44, 0.08);
 }
 
@@ -163,7 +195,7 @@
   top: 0;
   left: 0;
   right: 0;
-  z-index: 4;
+  z-index: 8;
   background: transparent !important;
   border-bottom: 0 !important;
 }
@@ -188,9 +220,22 @@
   display: none;
 }
 
+.coming-soon-mode,
+.coming-soon-mode > .gradient,
+.coming-soon-mode #MainContent,
+.coming-soon-mode .content-for-layout {
+  background: transparent !important;
+}
+
 .coming-soon-mode .cart-drawer,
 .coming-soon-mode .cart-notification {
   display: none !important;
+}
+
+.coming-soon-mode .newsletter,
+.coming-soon-mode .newsletter__wrapper,
+.coming-soon-mode .content-container {
+  background: rgba(238, 241, 234, 0.9) !important;
 }
 
 .coming-soon-mode .newsletter h2 {
@@ -203,6 +248,19 @@
   font-family: var(--font-body-family, 'Instrument Sans', sans-serif);
 }
 
-.coming-soon-newsletter .newsletter__wrapper {
+.coming-soon-mode .footer {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.9) !important;
+}
+
+.coming-soon-mode .section-header {
   background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coming-soon-float,
+  .coming-soon-world__bg {
+    transition: none;
+  }
 }

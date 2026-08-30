@@ -1,92 +1,136 @@
 {{ 'coming-soon.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'coming-soon.js' | asset_url }}" defer="defer"></script>
 
-{%- liquid
-  assign hero_image = section.settings.hero_image
-  assign hero_alt = shop.name | append: ' — Mount Tamborine'
-  if hero_image != blank and hero_image.alt != blank
-    assign hero_alt = hero_image.alt
-  endif
--%}
+<div class="coming-soon-world" data-coming-soon-world>
+  <div class="coming-soon-world__stage">
+    <img
+      class="coming-soon-world__bg"
+      data-coming-soon-bg
+      src="{{ 'miss-mumbles-world-tall.jpg' | asset_url }}"
+      alt=""
+      width="1080"
+      height="1920"
+    >
+  </div>
 
-<section class="coming-soon" id="coming-soon">
-  <div class="coming-soon__hero">
-    <div class="coming-soon__media">
-      {%- if hero_image != blank -%}
-        {{
-          hero_image
-          | image_url: width: 2400
-          | image_tag:
-            loading: 'eager',
-            fetchpriority: 'high',
-            widths: '750, 1100, 1500, 1780, 2000, 2400',
-            sizes: '100vw',
-            alt: hero_alt
-        }}
-      {%- else -%}
-        <img
-          src="{{ 'miss-mumbles-hero.jpg' | asset_url }}"
-          alt="{{ shop.name }} — Mount Tamborine"
-          width="1920"
-          height="1080"
-          fetchpriority="high"
-        >
-      {%- endif -%}
-    </div>
-    <div class="coming-soon__shade"></div>
-    <div class="coming-soon__hero-inner">
-      <div>
-        {%- if section.settings.eyebrow != blank -%}
-          <p class="coming-soon__eyebrow">{{ section.settings.eyebrow }}</p>
-        {%- endif -%}
-        {%- if section.settings.heading != blank -%}
-          <h2 class="coming-soon__title">{{ section.settings.heading }}</h2>
+  <div class="coming-soon-world__layers" data-coming-soon-layers aria-hidden="true">
+    <img
+      class="coming-soon-float"
+      data-depth="0.45"
+      src="{{ 'mm-butterfly-1.png' | asset_url }}"
+      alt=""
+      style="top: 8%; left: 6%;"
+      width="400"
+      height="400"
+    >
+    <img
+      class="coming-soon-float coming-soon-float--sm"
+      data-depth="0.7"
+      src="{{ 'mm-bee-1.png' | asset_url }}"
+      alt=""
+      style="top: 14%; right: 10%; left: auto;"
+      width="320"
+      height="320"
+    >
+    <img
+      class="coming-soon-float"
+      data-depth="0.3"
+      src="{{ 'mm-butterfly-2.png' | asset_url }}"
+      alt=""
+      style="top: 32%; right: 8%; left: auto;"
+      width="400"
+      height="400"
+    >
+    <img
+      class="coming-soon-float coming-soon-float--lg"
+      data-depth="0.22"
+      src="{{ 'mm-foliage.png' | asset_url }}"
+      alt=""
+      style="top: 38%; left: -6%;"
+      width="640"
+      height="640"
+    >
+    <img
+      class="coming-soon-float coming-soon-float--sm"
+      data-depth="0.55"
+      src="{{ 'mm-bee-2.png' | asset_url }}"
+      alt=""
+      style="top: 48%; left: 18%;"
+      width="320"
+      height="320"
+    >
+    <img
+      class="coming-soon-float"
+      data-depth="0.38"
+      src="{{ 'mm-butterfly-1.png' | asset_url }}"
+      alt=""
+      style="top: 58%; right: 4%; left: auto; transform: scaleX(-1);"
+      width="400"
+      height="400"
+    >
+    <img
+      class="coming-soon-float coming-soon-float--lg"
+      data-depth="0.18"
+      src="{{ 'mm-foliage.png' | asset_url }}"
+      alt=""
+      style="top: 72%; right: -8%; left: auto;"
+      width="640"
+      height="640"
+    >
+  </div>
+
+  <section class="coming-soon" id="coming-soon">
+    <div class="coming-soon__hero">
+      <div class="coming-soon__shade"></div>
+      <div class="coming-soon__hero-inner">
+        <div>
+          {%- if section.settings.eyebrow != blank -%}
+            <p class="coming-soon__eyebrow">{{ section.settings.eyebrow }}</p>
+          {%- endif -%}
+          {%- if section.settings.heading != blank -%}
+            <h2 class="coming-soon__title">{{ section.settings.heading }}</h2>
+          {%- endif -%}
+        </div>
+        {%- if section.settings.hero_text != blank -%}
+          <p class="coming-soon__lede">{{ section.settings.hero_text }}</p>
         {%- endif -%}
       </div>
-      {%- if section.settings.hero_text != blank -%}
-        <p class="coming-soon__lede">{{ section.settings.hero_text }}</p>
-      {%- endif -%}
     </div>
-  </div>
 
-  <div class="coming-soon__panel">
-    <div class="coming-soon__panel-inner">
-      {%- if section.settings.about_heading != blank -%}
-        <h2>{{ section.settings.about_heading }}</h2>
-      {%- endif -%}
-      <div class="coming-soon__rule"></div>
-      {%- if section.settings.about_text != blank -%}
-        <div class="rte">{{ section.settings.about_text }}</div>
-      {%- endif -%}
+    <div class="coming-soon__panel">
+      <div class="coming-soon__panel-inner">
+        {%- if section.settings.about_heading != blank -%}
+          <h2>{{ section.settings.about_heading }}</h2>
+        {%- endif -%}
+        <div class="coming-soon__rule"></div>
+        {%- if section.settings.about_text != blank -%}
+          <div class="rte">{{ section.settings.about_text }}</div>
+        {%- endif -%}
+      </div>
     </div>
-  </div>
 
-  <div class="coming-soon__panel coming-soon__panel--note">
-    <div class="coming-soon__panel-inner">
-      {%- if section.settings.note_kicker != blank -%}
-        <p class="coming-soon__kicker">{{ section.settings.note_kicker }}</p>
-      {%- endif -%}
-      {%- if section.settings.note_heading != blank -%}
-        <h2>{{ section.settings.note_heading }}</h2>
-      {%- endif -%}
-      {%- if section.settings.note_text != blank -%}
-        <div class="rte">{{ section.settings.note_text }}</div>
-      {%- endif -%}
+    <div class="coming-soon__panel coming-soon__panel--note">
+      <div class="coming-soon__panel-inner">
+        {%- if section.settings.note_kicker != blank -%}
+          <p class="coming-soon__kicker">{{ section.settings.note_kicker }}</p>
+        {%- endif -%}
+        {%- if section.settings.note_heading != blank -%}
+          <h2>{{ section.settings.note_heading }}</h2>
+        {%- endif -%}
+        {%- if section.settings.note_text != blank -%}
+          <div class="rte">{{ section.settings.note_text }}</div>
+        {%- endif -%}
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+</div>
 
 {% schema %}
 {
   "name": "Coming soon",
-  "tag": "section",
+  "tag": "div",
   "class": "section-coming-soon",
   "settings": [
-    {
-      "type": "image_picker",
-      "id": "hero_image",
-      "label": "Hero image",
-      "info": "Leave blank to use the painted Mount Tamborine landscape included with the theme."
-    },
     {
       "type": "text",
       "id": "eyebrow",
