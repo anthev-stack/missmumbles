@@ -242,7 +242,7 @@
 .coming-soon-mode > .gradient,
 .coming-soon-mode #MainContent,
 .coming-soon-mode .content-for-layout {
-  background: transparent !important;
+  background: #2c1c14 !important;
 }
 
 .coming-soon-mode .cart-drawer,
