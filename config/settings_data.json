@@ -2,6 +2,7 @@
   "current": "Dawn",
   "presets": {
     "Dawn": {
+      "coming_soon_homepage": true,
       "logo_width": 90,
       "customer_account_menu": "customer-account-main-menu",
       "color_schemes": {

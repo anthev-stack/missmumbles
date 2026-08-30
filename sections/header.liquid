@@ -137,7 +137,7 @@
 {% liquid
   assign header_tag = 'div'
 
-  if section.settings.sticky_header_type != 'none'
+  if section.settings.sticky_header_type != 'none' and settings.coming_soon_homepage == false
     assign header_tag = 'sticky-header'
   endif
 %}
@@ -146,7 +146,7 @@
   {% if header_tag == 'sticky-header' %}
     data-sticky-type="{{ section.settings.sticky_header_type }}"
   {% endif %}
-  class="header-wrapper color-{{ section.settings.color_scheme }} gradient{% if section.settings.show_line_separator %} header-wrapper--border-bottom{% endif %}"
+  class="header-wrapper color-{{ section.settings.color_scheme }} gradient{% if section.settings.show_line_separator and settings.coming_soon_homepage == false %} header-wrapper--border-bottom{% endif %}{% if settings.coming_soon_homepage %} header-wrapper--coming-soon{% endif %}"
 >
   {%- liquid
     assign social_links = false
@@ -171,11 +171,11 @@
         assign render_search_left = true
       endif
 
-      if section.settings.menu != blank
+      if settings.coming_soon_homepage == false and section.settings.menu != blank
         render 'header-drawer', show_country_selector: country_selector, show_language_selector: language_selector, show_social_links: social_links
       endif
 
-      if render_search_left
+      if settings.coming_soon_homepage == false and render_search_left
         render 'header-search', input_id: 'Search-In-Modal-1'
       endif
     -%}
@@ -214,7 +214,7 @@
     {%- endif -%}
 
     {%- liquid
-      if section.settings.menu != blank
+      if settings.coming_soon_homepage == false and section.settings.menu != blank
         if section.settings.menu_type_desktop == 'dropdown'
           render 'header-dropdown-menu'
         elsif section.settings.menu_type_desktop != 'drawer'
@@ -256,6 +256,7 @@
       {%- endif -%}
     {%- endif -%}
 
+    {%- unless settings.coming_soon_homepage -%}
     <div class="header__icons{% if section.settings.enable_country_selector or section.settings.enable_language_selector %} header__icons--localization header-localization{% endif %}">
       <div class="desktop-localization-wrapper">
         {%- if section.settings.enable_country_selector and localization.available_countries.size > 1 -%}
@@ -316,10 +317,11 @@
         {%- endif -%}
       </a>
     </div>
+    {%- endunless -%}
   </header>
 </{{ header_tag }}>
 
-{%- if settings.cart_type == 'notification' -%}
+{%- if settings.cart_type == 'notification' and settings.coming_soon_homepage == false -%}
   {%- render 'cart-notification',
     color_scheme: section.settings.color_scheme,
     desktop_menu_type: section.settings.menu_type_desktop

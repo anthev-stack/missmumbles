@@ -8,6 +8,18 @@
     "theme_support_url": "https://support.shopify.com/"
   },
   {
+    "name": "Coming soon",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "coming_soon_homepage",
+        "label": "Show coming soon homepage",
+        "default": true,
+        "info": "Hides products and shop pages. Visitors see an introductory page with a newsletter instead. Turn this off when the store is ready to sell."
+      }
+    ]
+  },
+  {
     "name": "t:settings_schema.logo.name",
     "settings": [
       {

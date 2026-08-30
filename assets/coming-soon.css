@@ -1,0 +1,208 @@
+.coming-soon {
+  --mm-script: var(--font-title-family, 'Cedarville Cursive', cursive);
+  --mm-sans: var(--font-body-family, 'Instrument Sans', sans-serif);
+  --mm-ink: #2c322c;
+  --mm-muted: #5c645c;
+  --mm-paper: #f7f4ee;
+  --mm-sage: #6b7a63;
+  color: var(--mm-ink);
+  background: var(--mm-paper);
+}
+
+.coming-soon * {
+  box-sizing: border-box;
+}
+
+.coming-soon__hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: #fff;
+  overflow: hidden;
+}
+
+.coming-soon__media,
+.coming-soon__media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.coming-soon__media {
+  background:
+    radial-gradient(ellipse at 30% 70%, rgba(90, 110, 80, 0.25), transparent 50%),
+    linear-gradient(180deg, #8aa0a8 0%, #6d7f6a 45%, #4a5a48 100%);
+}
+
+.coming-soon__shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(20, 28, 24, 0.28) 0%, rgba(20, 28, 24, 0.08) 38%, rgba(20, 28, 24, 0.55) 100%);
+  pointer-events: none;
+}
+
+.coming-soon__hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 2.4rem;
+  width: 100%;
+  max-width: 120rem;
+  margin: 0 auto;
+  padding: 4.8rem 2.4rem 6.4rem;
+}
+
+@media screen and (min-width: 750px) {
+  .coming-soon__hero-inner {
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: end;
+    padding: 6.4rem 4.8rem 7.2rem;
+  }
+}
+
+.coming-soon__eyebrow {
+  margin: 0 0 0.8rem;
+  font-family: var(--mm-sans);
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.coming-soon__title {
+  margin: 0;
+  font-family: var(--mm-script);
+  font-size: clamp(4.4rem, 8vw, 8.8rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+}
+
+.coming-soon__lede {
+  margin: 0;
+  max-width: 36rem;
+  font-family: var(--mm-sans);
+  font-size: 1.5rem;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  line-height: 1.7;
+  justify-self: end;
+}
+
+.coming-soon__panel {
+  padding: 6.4rem 2.4rem;
+}
+
+@media screen and (min-width: 750px) {
+  .coming-soon__panel {
+    padding: 9.6rem 4.8rem;
+  }
+}
+
+.coming-soon__panel-inner {
+  max-width: 76rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.coming-soon__panel h2 {
+  margin: 0 0 2.4rem;
+  font-family: var(--mm-script);
+  font-size: clamp(3.6rem, 6vw, 6.4rem);
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--mm-ink);
+}
+
+.coming-soon__panel .rte,
+.coming-soon__panel p {
+  margin: 0 auto 1.8rem;
+  max-width: 62rem;
+  font-family: var(--mm-sans);
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: 0.02em;
+  color: var(--mm-muted);
+}
+
+.coming-soon__panel .rte p:last-child {
+  margin-bottom: 0;
+}
+
+.coming-soon__panel--note {
+  background: #fff;
+  border-top: 1px solid rgba(44, 50, 44, 0.08);
+}
+
+.coming-soon__kicker {
+  margin: 0 0 1.2rem;
+  font-family: var(--mm-sans);
+  font-size: 1.1rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--mm-sage);
+}
+
+.coming-soon__rule {
+  width: 4.8rem;
+  height: 1px;
+  margin: 0 auto 2.4rem;
+  background: var(--mm-sage);
+  opacity: 0.55;
+}
+
+.header-wrapper--coming-soon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 4;
+  background: transparent !important;
+  border-bottom: 0 !important;
+}
+
+.header-wrapper--coming-soon .header {
+  grid-template-areas: 'heading icons';
+  grid-template-columns: 1fr auto;
+}
+
+.header-wrapper--coming-soon .header__heading,
+.header-wrapper--coming-soon .header__heading-link,
+.header-wrapper--coming-soon .header__heading-link .h2 {
+  color: #fff;
+  font-family: var(--font-title-family, 'Cedarville Cursive', cursive);
+  font-size: clamp(2.8rem, 4vw, 4.2rem);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+}
+
+.header-wrapper--coming-soon .header__icons {
+  display: none;
+}
+
+.coming-soon-mode .cart-drawer,
+.coming-soon-mode .cart-notification {
+  display: none !important;
+}
+
+.coming-soon-mode .newsletter h2 {
+  font-family: var(--font-title-family, 'Cedarville Cursive', cursive);
+  font-weight: 400;
+}
+
+.coming-soon-mode .newsletter__subheading,
+.coming-soon-mode .newsletter__subheading p {
+  font-family: var(--font-body-family, 'Instrument Sans', sans-serif);
+}
+
+.coming-soon-newsletter .newsletter__wrapper {
+  background: transparent;
+}
