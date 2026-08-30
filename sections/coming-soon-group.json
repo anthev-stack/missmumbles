@@ -36,7 +36,7 @@
         }
       },
       "block_order": ["heading", "paragraph", "email_form"],
-      "custom_css": [".newsletter, .newsletter__wrapper, .content-container { background: rgba(238, 241, 234, 0.9) !important; }"],
+      "custom_css": [".newsletter, .newsletter__wrapper, .content-container { background: transparent !important; color: #fff; }"],
       "settings": {
         "color_scheme": "scheme-1",
         "full_width": true,

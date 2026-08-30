@@ -1,14 +1,14 @@
 .coming-soon {
   --mm-script: var(--font-title-family, 'Cedarville Cursive', cursive);
   --mm-sans: var(--font-body-family, 'Instrument Sans', sans-serif);
-  --mm-ink: #2c322c;
-  --mm-muted: #5c645c;
-  --mm-paper: rgba(247, 244, 238, 0.9);
-  --mm-sage: #6b7a63;
-  color: var(--mm-ink);
+  --mm-ink: #ffffff;
+  --mm-muted: #ffffff;
+  --mm-sage: #ffffff;
+  color: #fff;
   background: transparent;
   position: relative;
   z-index: 2;
+  text-shadow: 0 1px 12px rgba(20, 28, 24, 0.45);
 }
 
 .coming-soon * {
@@ -46,7 +46,6 @@
   position: absolute;
   width: min(28vw, 22rem);
   height: auto;
-  mix-blend-mode: multiply;
   filter: drop-shadow(0 12px 18px rgba(30, 36, 28, 0.18));
   will-change: transform;
 }
@@ -102,6 +101,7 @@
   font-weight: 400;
   letter-spacing: 0.28em;
   text-transform: uppercase;
+  color: #fff;
 }
 
 .coming-soon__title {
@@ -111,6 +111,7 @@
   font-weight: 400;
   line-height: 1.05;
   letter-spacing: 0.01em;
+  color: #fff;
 }
 
 .coming-soon__lede {
@@ -122,13 +123,14 @@
   letter-spacing: 0.04em;
   line-height: 1.7;
   justify-self: end;
+  color: #fff;
 }
 
 .coming-soon__panel {
   position: relative;
   z-index: 2;
   padding: 6.4rem 2.4rem;
-  background: var(--mm-paper);
+  background: transparent;
 }
 
 @media screen and (min-width: 750px) {
@@ -149,10 +151,12 @@
   font-size: clamp(3.6rem, 6vw, 6.4rem);
   font-weight: 400;
   line-height: 1.15;
-  color: var(--mm-ink);
+  color: #fff;
 }
 
 .coming-soon__panel .rte,
+.coming-soon__panel .rte p,
+.coming-soon__panel .rte a,
 .coming-soon__panel p {
   margin: 0 auto 1.8rem;
   max-width: 62rem;
@@ -161,7 +165,7 @@
   font-weight: 400;
   line-height: 1.7;
   letter-spacing: 0.02em;
-  color: var(--mm-muted);
+  color: #fff;
 }
 
 .coming-soon__panel .rte p:last-child {
@@ -169,8 +173,8 @@
 }
 
 .coming-soon__panel--note {
-  background: rgba(255, 255, 255, 0.9);
-  border-top: 1px solid rgba(44, 50, 44, 0.08);
+  background: transparent;
+  border-top: 0;
 }
 
 .coming-soon__kicker {
@@ -179,15 +183,15 @@
   font-size: 1.1rem;
   letter-spacing: 0.32em;
   text-transform: uppercase;
-  color: var(--mm-sage);
+  color: #fff;
 }
 
 .coming-soon__rule {
   width: 4.8rem;
   height: 1px;
   margin: 0 auto 2.4rem;
-  background: var(--mm-sage);
-  opacity: 0.55;
+  background: #fff;
+}  opacity: 0.55;
 }
 
 .header-wrapper--coming-soon {
@@ -235,7 +239,21 @@
 .coming-soon-mode .newsletter,
 .coming-soon-mode .newsletter__wrapper,
 .coming-soon-mode .content-container {
-  background: rgba(238, 241, 234, 0.9) !important;
+  background: transparent !important;
+  color: #fff;
+}
+
+.coming-soon-mode .newsletter h2,
+.coming-soon-mode .newsletter .inline-richtext,
+.coming-soon-mode .newsletter__subheading,
+.coming-soon-mode .newsletter__subheading p,
+.coming-soon-mode .newsletter .rte,
+.coming-soon-mode .footer,
+.coming-soon-mode .footer *,
+.coming-soon-mode .footer a,
+.coming-soon-mode .footer h2,
+.coming-soon-mode .copyright__content {
+  color: #fff !important;
 }
 
 .coming-soon-mode .newsletter h2 {
@@ -251,7 +269,17 @@
 .coming-soon-mode .footer {
   position: relative;
   z-index: 2;
-  background: rgba(255, 255, 255, 0.9) !important;
+  background: transparent !important;
+}
+
+.coming-soon-mode .field__input,
+.coming-soon-mode .field__label {
+  color: #fff;
+}
+
+.coming-soon-mode .field:after,
+.coming-soon-mode .field:before {
+  box-shadow: none;
 }
 
 .coming-soon-mode .section-header {
