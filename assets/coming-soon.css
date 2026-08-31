@@ -1,3 +1,10 @@
+.coming-soon-world {
+  position: relative;
+  overflow: hidden;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
 .coming-soon {
   --mm-script: var(--font-title-family, 'Cedarville Cursive', cursive);
   --mm-sans: var(--font-body-family, 'Instrument Sans', sans-serif);
@@ -18,12 +25,18 @@
 .coming-soon-world__stage {
   position: fixed;
   inset: 0;
+  width: 100%;
+  height: 100svh;
+  max-height: 100svh;
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
 }
 
 .coming-soon-world__bg {
+  position: absolute;
+  top: 0;
+  left: 0;
   display: block;
   width: 100%;
   max-width: 100%;
@@ -35,9 +48,10 @@
 
 .coming-soon-world__layers {
   position: absolute;
-  top: 0;
-  left: 0;
+  inset: 0;
   width: 100%;
+  height: 100%;
+  overflow: hidden;
   z-index: 1;
   pointer-events: none;
 }
@@ -245,6 +259,33 @@
   background: #2c1c14 !important;
 }
 
+html:has(body.coming-soon-mode),
+body.coming-soon-mode {
+  min-height: 100%;
+  min-height: 100svh;
+  overflow-x: hidden;
+}
+
+body.coming-soon-mode {
+  display: flex;
+  flex-direction: column;
+}
+
+body.coming-soon-mode .section-coming-soon {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+body.coming-soon-mode .shopify-section-group-footer-group {
+  margin-top: auto;
+  width: 100%;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 10;
+}
+
 .coming-soon-mode .cart-drawer,
 .coming-soon-mode .cart-notification {
   display: none !important;
@@ -266,8 +307,9 @@
 
 .coming-soon-mode .footer.footer--mm {
   position: relative;
-  z-index: 4;
+  z-index: 10;
   background: #8fa06e !important;
+  margin-top: 0;
 }
 
 .coming-soon-mode .field__input,

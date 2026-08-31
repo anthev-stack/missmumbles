@@ -3,22 +3,12 @@
   if (!world) return;
 
   const bg = world.querySelector('[data-coming-soon-bg]');
-  const layers = world.querySelector('[data-coming-soon-layers]');
   const floats = world.querySelectorAll('[data-depth]');
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   let mouseX = 0;
   let mouseY = 0;
   let ticking = false;
-
-  if (layers) {
-    document.body.appendChild(layers);
-  }
-
-  function sizeLayers() {
-    if (!layers) return;
-    layers.style.height = document.documentElement.scrollHeight + 'px';
-  }
 
   function progress() {
     const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
@@ -65,19 +55,11 @@
   }
 
   window.addEventListener('scroll', requestPaint, { passive: true });
-  window.addEventListener('resize', function () {
-    sizeLayers();
-    requestPaint();
-  });
+  window.addEventListener('resize', requestPaint);
   if (bg && bg.complete) {
-    sizeLayers();
     requestPaint();
   } else if (bg) {
-    bg.addEventListener('load', function () {
-      sizeLayers();
-      requestPaint();
-    });
+    bg.addEventListener('load', requestPaint);
   }
-  sizeLayers();
   requestPaint();
 })();
