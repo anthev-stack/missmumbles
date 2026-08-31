@@ -6,10 +6,12 @@
     <img
       class="coming-soon-world__bg"
       data-coming-soon-bg
+      data-bg-scale="{% if settings.coming_soon_background_blur > 0 %}1.06{% else %}1{% endif %}"
       src="{{ 'miss-mumbles-world-tall.jpg' | asset_url }}"
       alt=""
       width="1080"
       height="1920"
+      style="filter: blur({{ settings.coming_soon_background_blur }}px);"
     >
   </div>
 

@@ -3,6 +3,7 @@
   "presets": {
     "Dawn": {
       "coming_soon_homepage": true,
+      "coming_soon_background_blur": 0,
       "logo_width": 90,
       "customer_account_menu": "customer-account-main-menu",
       "color_schemes": {

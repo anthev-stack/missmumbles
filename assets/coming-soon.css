@@ -252,39 +252,22 @@
 
 .coming-soon-mode .newsletter,
 .coming-soon-mode .newsletter__wrapper,
-.coming-soon-mode .content-container,
-.coming-soon-mode .footer {
+.coming-soon-mode .content-container {
   position: relative;
   z-index: 4;
   background: transparent !important;
   color: #fff;
 }
 
-.coming-soon-mode .newsletter h2,
-.coming-soon-mode .newsletter .inline-richtext,
-.coming-soon-mode .newsletter__subheading,
-.coming-soon-mode .newsletter__subheading p,
-.coming-soon-mode .newsletter .rte,
-.coming-soon-mode .footer,
-.coming-soon-mode .footer *,
-.coming-soon-mode .footer a,
-.coming-soon-mode .footer h2,
-.coming-soon-mode .copyright__content {
+.coming-soon-mode .footer.footer--mm,
+.coming-soon-mode .footer.footer--mm * {
   color: #fff !important;
 }
 
-.coming-soon-mode .newsletter h2 {
-  font-family: var(--font-title-family, 'Cedarville Cursive', cursive);
-  font-weight: 400;
-}
-
-.coming-soon-mode .newsletter__subheading,
-.coming-soon-mode .newsletter__subheading p {
-  font-family: var(--font-body-family, 'Instrument Sans', sans-serif);
-}
-
-.coming-soon-mode .footer {
-  background: transparent !important;
+.coming-soon-mode .footer.footer--mm {
+  position: relative;
+  z-index: 4;
+  background: #8fa06e !important;
 }
 
 .coming-soon-mode .field__input,

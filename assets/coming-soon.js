@@ -31,7 +31,8 @@
 
     if (bg) {
       const extra = Math.max(0, bg.scrollHeight - window.innerHeight);
-      bg.style.transform = 'translate3d(0,' + (-extra * p) + 'px,0)';
+      const scale = parseFloat(bg.getAttribute('data-bg-scale') || '1');
+      bg.style.transform = 'translate3d(0,' + (-extra * p) + 'px,0) scale(' + scale + ')';
     }
 
     floats.forEach(function (el) {

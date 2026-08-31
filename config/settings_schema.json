@@ -16,6 +16,17 @@
         "label": "Show coming soon homepage",
         "default": true,
         "info": "Hides products and shop pages. Visitors see an introductory page with a newsletter instead. Turn this off when the store is ready to sell."
+      },
+      {
+        "type": "range",
+        "id": "coming_soon_background_blur",
+        "min": 0,
+        "max": 20,
+        "step": 1,
+        "unit": "px",
+        "label": "Background blur",
+        "default": 0,
+        "info": "Softens the coming soon landscape. 0 is sharp."
       }
     ]
   },

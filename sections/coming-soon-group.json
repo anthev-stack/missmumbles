@@ -14,36 +14,7 @@
         "note_heading": "We're arranging the shelves",
         "note_text": "<p>Our new online home is being tended with the same care as the shop floor. In the meantime, you are most welcome to linger here, learn a little about Miss Mumbles, and leave your email so we can let you know when the doors open online.</p><p>Until then, the mountain is still here — and so are we.</p>"
       }
-    },
-    "newsletter": {
-      "type": "newsletter",
-      "blocks": {
-        "heading": {
-          "type": "heading",
-          "settings": {
-            "heading": "Save a place at the door",
-            "heading_size": "h1"
-          }
-        },
-        "paragraph": {
-          "type": "paragraph",
-          "settings": {
-            "text": "<p>Be the first to know when Miss Mumbles opens online — new arrivals, mountain-made gifts, and quiet news from Tamborine.</p>"
-          }
-        },
-        "email_form": {
-          "type": "email_form"
-        }
-      },
-      "block_order": ["heading", "paragraph", "email_form"],
-      "custom_css": [".newsletter, .newsletter__wrapper, .content-container { background: transparent !important; color: #fff; }"],
-      "settings": {
-        "color_scheme": "scheme-1",
-        "full_width": true,
-        "padding_top": 64,
-        "padding_bottom": 72
-      }
     }
   },
-  "order": ["coming-soon", "newsletter"]
+  "order": ["coming-soon"]
 }
