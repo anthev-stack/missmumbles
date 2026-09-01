@@ -16,7 +16,7 @@
       "settings": {
         "color_scheme": "scheme-1",
         "newsletter_enable": true,
-        "newsletter_heading": "Save a place at the door",
+        "newsletter_heading": "Sign up to our newsletter",
         "enable_follow_on_shop": false,
         "show_social": true,
         "enable_country_selector": false,
@@ -24,8 +24,8 @@
         "payment_enable": false,
         "show_policy": false,
         "margin_top": 0,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 20,
+        "padding_bottom": 20
       }
     }
   },
