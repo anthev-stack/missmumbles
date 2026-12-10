@@ -15,16 +15,16 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Browse our latest products",
+            "heading": "SHOP THE LATEST",
             "heading_size": "h0"
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Shop all",
+            "button_label_1": "VIEW ALL",
             "button_link_1": "shopify://collections/all",
-            "button_style_secondary_1": true,
+            "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
             "button_style_secondary_2": false
@@ -37,9 +37,9 @@
       ],
       "settings": {
         "image": "shopify://shop_images/f56c22b3-3d5f-454b-95d8-0869b90825c4.png",
-        "image_overlay_opacity": 70,
+        "image_overlay_opacity": 20,
         "image_height": "small",
-        "image_behavior": "zoom-in",
+        "image_behavior": "none",
         "desktop_content_position": "top-right",
         "desktop_content_alignment": "center",
         "show_text_box": false,
