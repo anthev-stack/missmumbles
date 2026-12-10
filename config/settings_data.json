@@ -396,5 +396,10 @@
         }
       }
     }
+  },
+  "platform_customizations": {
+    "custom_css": [
+      ".banner__heading {font-family: 'Cedarville Cursive', cursive;}"
+    ]
   }
 }
