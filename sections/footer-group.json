@@ -13,8 +13,9 @@
   "sections": {
     "footer": {
       "type": "footer",
+      "disabled": true,
       "settings": {
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-3",
         "newsletter_enable": true,
         "newsletter_heading": "Sign up to our newsletter",
         "enable_follow_on_shop": false,
