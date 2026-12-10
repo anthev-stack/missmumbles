@@ -9,7 +9,7 @@
  */
 {
   "current": {
-    "coming_soon_homepage": false,
+    "coming_soon_homepage": true,
     "coming_soon_background_blur": 5,
     "logo_width": 90,
     "type_header_font": "assistant_n4",
@@ -202,12 +202,12 @@
       },
       "scheme-e0a612c9-a1e9-4521-a87f-ecc1728ed52c": {
         "settings": {
-          "background": "#81995E",
+          "background": "#81995e",
           "background_gradient": "",
-          "text": "#FFFFFF",
-          "button": "#FFFFFF",
+          "text": "#ffffff",
+          "button": "#ffffff",
           "button_label": "#ffffff",
-          "secondary_button_label": "#FFFFFF",
+          "secondary_button_label": "#ffffff",
           "shadow": "#121212"
         }
       }
