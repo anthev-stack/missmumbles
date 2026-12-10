@@ -9,7 +9,7 @@
  */
 {
   "current": {
-    "coming_soon_homepage": true,
+    "coming_soon_homepage": false,
     "coming_soon_background_blur": 5,
     "logo_width": 90,
     "type_header_font": "assistant_n4",
@@ -103,7 +103,7 @@
     "drawer_shadow_horizontal_offset": 0,
     "drawer_shadow_vertical_offset": 4,
     "drawer_shadow_blur": 5,
-    "badge_position": "bottom left",
+    "badge_position": "bottom right",
     "badge_corner_radius": 40,
     "sale_badge_color_scheme": "scheme-4",
     "sold_out_badge_color_scheme": "scheme-3",
