@@ -120,8 +120,8 @@
     "social_tumblr_link": "",
     "social_vimeo_link": "",
     "predictive_search_enabled": true,
-    "predictive_search_show_vendor": false,
-    "predictive_search_show_price": false,
+    "predictive_search_show_vendor": true,
+    "predictive_search_show_price": true,
     "currency_code_enabled": true,
     "cart_type": "notification",
     "show_vendor": false,
@@ -197,6 +197,17 @@
           "button": "#ffffff",
           "button_label": "#334fb4",
           "secondary_button_label": "#ffffff",
+          "shadow": "#121212"
+        }
+      },
+      "scheme-e0a612c9-a1e9-4521-a87f-ecc1728ed52c": {
+        "settings": {
+          "background": "#81995E",
+          "background_gradient": "",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#FFFFFF",
           "shadow": "#121212"
         }
       }
@@ -399,7 +410,7 @@
   },
   "platform_customizations": {
     "custom_css": [
-      ".banner__heading {font-family: 'Cedarville Cursive', cursive;}"
+      ".banner__heading {font-family: \"Cedarville Cursive\", cursive;}"
     ]
   }
 }
