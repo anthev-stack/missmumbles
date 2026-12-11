@@ -410,7 +410,10 @@
   },
   "platform_customizations": {
     "custom_css": [
-      ".banner__heading {font-family: \"Cedarville Cursive\", cursive;}"
+      ".banner__heading {font-family: \"Cedarville Cursive\", cursive;}",
+      ".product__description {font-size: 80%;}",
+      "ul {list-style-position: outside; padding-left: 20px;}",
+      "ul li {padding-left: 5px; line-height: 1.5; vertical-align: middle;}"
     ]
   }
 }
