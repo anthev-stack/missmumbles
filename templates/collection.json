@@ -12,7 +12,7 @@
     "banner": {
       "type": "main-collection-banner",
       "custom_css": [
-        ".p collection-hero__description {font-size: 1px;}"
+        ".collection-hero__description {font-size: 85%;}"
       ],
       "settings": {
         "show_collection_description": true,
