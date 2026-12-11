@@ -9,7 +9,7 @@
  */
 {
   "current": {
-    "coming_soon_homepage": true,
+    "coming_soon_homepage": false,
     "coming_soon_background_blur": 5,
     "logo_width": 90,
     "type_header_font": "assistant_n4",
